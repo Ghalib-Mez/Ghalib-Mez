@@ -5,9 +5,12 @@
 ---
 
 ## About Me
-I'm **Ghalib Mez**, a full-stack developer with 5 years of experience.  
-I specialize in **Next.js**, **Node.js**, and **Kotlin**, and I also have experience with **Java**, **C#**, and **C++** for general-purpose programming.  
-I work with **Supabase**, **MySQL**, and **MongoDB**, and I'm currently learning **Rust** for system-level programming.  
+### ***Ghalib Mez*** — **Full-Stack Software Engineer** *(5 years of experience)*
+
+* **Core Expertise:** `Next.js` · `Node.js` · `Kotlin`
+* **Also Experienced With:** `Java` · `C#` · `C++` *(general programming)*
+* **Databases & Backend:** `Supabase` · `MySQL` · `MongoDB`
+* **Currently Learning:** ***Rust*** *(systems programming)*
 
 ---
 
